@@ -14,11 +14,11 @@ openssl req -new -key www.yourdomain.com.key -out www.yourdomain.com.csr
 4. csr去申请ssl证书。生成后会得到  crt 证书 然后在 nginx里进行配置。参考 `devops-scripts` 里的 `nginx/ssl.conf`
 
 ### NEW 自签过程
-CA: Certofocate Authority 证书授权中心
-签证机构：CA
-注册机构：RA
-证书吊销列表：CRL
-证书存取库：
+CA: Certofocate Authority 证书授权中心  
+签证机构：CA  
+注册机构：RA  
+证书吊销列表：CRL  
+证书存取库：  
 ------
 >证书申请及签署步骤
 >>1.生成申请请求  
