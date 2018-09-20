@@ -19,3 +19,20 @@ openssl req -new -key www.yourdomain.com.key -out www.yourdomain.com.csr
 >>2.RA核验  
 >>3.CA签署  
 >>4.获取证书  
+
+1. 创建所需的文件
+	```bash
+	touch index.txt  
+	echo 01> serial  
+	```
+	确保目录存在  
+2. CA自签证书
+	a. 生成私钥
+	```bash
+	(umask 077; openssl genras -out private/cakey.pem 2048)
+	```
+	b. 自签
+	```bash
+	openssl req -new -x509 -key private/cakey.pem -days 3650 -out cacert.pem
+	```
+	-new: 
