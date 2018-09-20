@@ -1,0 +1,14 @@
+
+1. 生成 带密码的 rsa key
+```bash
+openssl genrsa -des3 -out www.yourdomain.com.pass. key 2048
+```
+2. 导出成没有密码的 rsa key
+```bash
+openssl rsa -in www.yourdomain.com.pass.key -out www.yourdomain.com.key
+```
+3. 用导出的没有密码的 rsa key 生成 csr
+```bash
+openssl req -new -key www.yourdomain.com.key -out www.yourdomain.com.csr
+```
+4. csr去申请ssl证书。生成后会得到  crt 证书 然后在 nginx里进行配置。参考 `devops-scripts` 里的 `nginx/ssl.conf`
