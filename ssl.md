@@ -15,7 +15,7 @@ openssl req -new -key www.yourdomain.com.key -out www.yourdomain.com.csr
 
 ### NEW 自签过程
 >证书申请及签署步骤
->>1.生成申请请求
->>2.RA核验
->>3.CA签署
->>4.获取证书
+>>1.生成申请请求  
+>>2.RA核验  
+>>3.CA签署  
+>>4.获取证书  
